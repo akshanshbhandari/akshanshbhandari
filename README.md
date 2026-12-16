@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me 👨‍💻 :
 I am a passionate **UI/UX Designer and BCA student** with an interest in creating clean, modern, and user-friendly digital experiences.<br><br>I have hands-on knowledge of **Figma, wireframing, prototyping, responsive design, and colour theory**, with a focus on improving usability, accessibility, and visual consistency.<br><br>Alongside UI/UX design, I have knowledge of **HTML, CSS, JavaScript, and Bootstrap**, which helps me understand the connection between design and front-end development.<br><br>I enjoy exploring new design trends, solving problems through design, and continuously improving my creative and technical skillsI am always open to learning opportunities, creative projects, internships, and collaborations that help me grow as a designer.
 
 
@@ -11,8 +11,3 @@ I am a passionate **UI/UX Designer and BCA student** with an interest in creatin
 ![](https://github-readme-stats.shion.dev/api?username=akshanshbhandari&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=akshanshbhandari&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=akshanshbhandari&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=akshanshbhandari&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
